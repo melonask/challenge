@@ -1,0 +1,8 @@
+{
+  "algorithm": "SHA-256",
+  "apiKey": "example-api-key",
+  "id": "example-submission-id",
+  "signature": "hex-hmac-signature",
+  "verificationData": "verified=true&expire=1791916800&classification=GOOD&score=0.01",
+  "verified": true
+}

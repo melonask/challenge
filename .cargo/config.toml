@@ -1,0 +1,2 @@
+[alias]
+xtask-ci = "test --all-features"
